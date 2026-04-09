@@ -1,11 +1,11 @@
-name = "matlux-dev"
+name = "venture-dev"
 agent_type = "openclaw"
 role = "development"
-description = "Development-focused node for Matlux-side work."
+description = "Development-focused node for venture or project work."
 workspace_root_mode = "estate"
 default_exposure = "local-only"
 notes = [
-  "Development-scoped by default.",
+  "Venture-scoped by default.",
   "No Gmail or Contacts capability by default.",
-  "No Discord exposure by default."
+  "No shared-channel exposure by default."
 ]

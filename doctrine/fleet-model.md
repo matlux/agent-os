@@ -17,8 +17,8 @@ Fleet doctrine should be generic across:
 - runtimes
 
 Fleet doctrine should not depend on:
-- Mathieu-specific knowledge
-- one specific OpenClaw home directory
+- principal-specific knowledge or CRM
+- one specific runtime home directory
 - one machine's current topology
 
 ## Rendering model
@@ -27,5 +27,5 @@ Runtime-specific tooling should render these semantics into concrete runtime sta
 
 Current intended render path:
 - `agent-os` defines meaning
-- `openclaw-ops-kit` materializes meaning for a specific runtime
-- `openclaw-home` stores live instance-local resolved state
+- runtime-specific ops tooling materializes that meaning
+- per-instance runtime homes store local resolved state

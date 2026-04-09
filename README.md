@@ -6,14 +6,18 @@ This repo is the canonical home for:
 - fleet-level doctrine
 - agent identity model
 - capability model
-- runtime-agnostic role/profile manifests
+- runtime-agnostic role and profile manifests
 
 This repo is not the home for:
-- Mathieu's personal knowledge or CRM (`agentic`)
-- live per-instance runtime state (`openclaw-home`)
-- operational tooling and renderers (`openclaw-ops-kit`)
+- principal-specific knowledge or CRM
+- live per-instance runtime state
+- operational tooling and renderers
 
 Current scope:
 - define the generic framework boundary
-- hold the first role/profile manifests
-- stay intentionally small until the adapter boundary is wired from `openclaw-ops-kit`
+- hold the first generic role/profile manifests
+- stay intentionally small until the adapter boundary is wired from runtime-specific ops tooling
+
+Design rule:
+- public-safe framework semantics belong here
+- private principal overlays and live inventory belong elsewhere

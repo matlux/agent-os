@@ -7,5 +7,5 @@ default_exposure = "local-only"
 notes = [
   "Broad estate access is expected.",
   "No Gmail or Contacts capability by default.",
-  "No Discord exposure by default."
+  "No shared-channel exposure by default."
 ]
