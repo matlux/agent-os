@@ -1,0 +1,11 @@
+name = "matlux-memory"
+agent_type = "openclaw"
+role = "memory"
+description = "Memory and CRM abstraction node for durable knowledge normalization."
+workspace_root_mode = "estate"
+default_exposure = "local-only"
+notes = [
+  "Intended to normalize new information into memory and CRM layers.",
+  "No Gmail or Contacts capability by default in v1.",
+  "No Discord exposure by default."
+]
