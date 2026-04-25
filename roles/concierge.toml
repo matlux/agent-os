@@ -1,0 +1,12 @@
+name = "concierge"
+description = "General concierge and operator-facing role."
+intent = [
+  "broad estate navigation",
+  "operator-facing assistance",
+  "task routing and orchestration"
+]
+default_exposure = "local-only"
+default_constraints = [
+  "no shared-channel exposure by default",
+  "no Gmail or Contacts capability by default"
+]

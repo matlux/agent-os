@@ -8,7 +8,7 @@ A fleet is the collective of deployed agent instances across hosts.
 - `host`: a machine or node in the fleet
 - `agent_instance`: one deployed agent runtime on a host
 - `agent_type`: the runtime family used by an agent instance
-- `profile`: a reusable intent/configuration shape for an agent instance
+- `role`: a reusable operating archetype independent of principal-specific naming
 
 ## Boundaries
 Fleet doctrine should be generic across:
@@ -29,3 +29,4 @@ Current intended render path:
 - `agent-os` defines meaning
 - runtime-specific ops tooling materializes that meaning
 - per-instance runtime homes store local resolved state
+- private fleet repos bind roles to named instances and principals

@@ -1,0 +1,12 @@
+name = "development"
+description = "Development-focused role for implementation and technical investigation."
+intent = [
+  "code implementation",
+  "technical debugging",
+  "repository-scoped development work"
+]
+default_exposure = "local-only"
+default_constraints = [
+  "no shared-channel exposure by default",
+  "no Gmail or Contacts capability by default"
+]

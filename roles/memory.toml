@@ -1,0 +1,12 @@
+name = "memory"
+description = "Memory normalization role for durable abstraction and CRM-style synthesis."
+intent = [
+  "normalize new information into durable memory layers",
+  "abstract events into structured knowledge",
+  "maintain long-term continuity records"
+]
+default_exposure = "local-only"
+default_constraints = [
+  "no shared-channel exposure by default",
+  "no Gmail or Contacts capability by default in v1"
+]

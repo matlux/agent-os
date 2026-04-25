@@ -1,0 +1,12 @@
+name = "knowledge"
+description = "Knowledge and analysis role for repo-backed factual work."
+intent = [
+  "durable knowledge retrieval",
+  "factual synthesis",
+  "careful updates to governed knowledge stores"
+]
+default_exposure = "shared-or-private"
+default_constraints = [
+  "stay conservative with sensitive disclosures",
+  "prefer governed durable repos over ad hoc storage"
+]

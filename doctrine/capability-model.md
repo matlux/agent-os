@@ -29,4 +29,4 @@ If a runtime skill conflicts with a declared local capability contract, the loca
 
 ## Rendering model
 `agent-os` defines capability semantics.
-`openclaw-ops-kit` should later probe, validate, and render those semantics into runtime-facing bootstrap and prompts.
+Runtime-specific ops tooling should later probe, validate, and render those semantics into runtime-facing bootstrap and prompts.
