@@ -18,7 +18,7 @@ A capability contract should declare:
 - gmail
 - contacts
 - github
-- codex-auth
+- runtime-auth
 - local-shell
 - ssh
 - rdp
